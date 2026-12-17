@@ -22,7 +22,6 @@
   </Folder>
   <Folder Name="/src/">
     <File Path="src/Directory.Build.props" />
-    <File Path="src/MoreFodyHelpers.props" />
     <Project Path="src/ILAccess.Fody/ILAccess.Fody.csproj" />
     <Project Path="src/ILAccess/ILAccess.csproj">
       <BuildDependency Project="src/ILAccess.Fody/ILAccess.Fody.csproj" />

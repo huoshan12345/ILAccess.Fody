@@ -12,5 +12,4 @@
     <PackageReference Include="Fody" PrivateAssets="none" />
     <PackageReference Include="FodyPackaging" PrivateAssets="All" />
   </ItemGroup>
-  <Import Project="..\MoreFodyHelpers.props" />
 </Project>

@@ -9,7 +9,7 @@
   <ItemGroup>
     <!-- Use Nullable instead of PolySharp to avoid bringing ValueTuple into the project that uses this package. -->
     <PackageReference Include="Nullable" PrivateAssets="all" />
-    <PackageReference Include="MoreFodyHelpers" GeneratePathProperty="true" />
+    <PackageReference Include="MoreFodyHelpers" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="..\ILAccess\ILAccessorKind.cs">
